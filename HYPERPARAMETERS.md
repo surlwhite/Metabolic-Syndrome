@@ -5,7 +5,9 @@ set (80% of the analytic sample, outcome-stratified). Scoring metric: average
 precision. Random seed 42. All models used `class_weight="balanced"`; no
 resampling was applied.
 
-Software: Python 3.10.9, scikit-learn 1.7.2, LightGBM 4.6.0, SHAP 0.48.0.
+Software: Python 3.10.9 with numpy 1.26.4, pandas 2.3.3, scipy 1.15.3,
+scikit-learn 1.7.2, LightGBM 4.6.0, SHAP 0.48.0, and matplotlib 3.10.8.
+Pinned versions are listed in `requirements.txt`.
 
 ## Logistic regression — 20 unique configurations searched
 
